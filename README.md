@@ -307,6 +307,12 @@ The file is open in Excel. Close it and re-run the script.
 **Phase 3 community research feels shallow**
 Install the `/last30days` skill. Without it, Phase 3 falls back to WebSearch only, missing Reddit thread data, X engagement signals, and YouTube content.
 
+**Need to schedule or publish the calendar**
+
+Use the [BulkPublish social media content skills](https://github.com/azeemkafridi/bulkpublish-api/tree/main/skills/social-media-content-skills)
+and obtain explicit approval of the final platform-by-platform preview before sending it through
+the [BulkPublish API or hosted MCP](https://app.bulkpublish.com/docs).
+
 **Audit can't find engagement metrics**
 The skill works from publicly visible data only. For impression counts, reach, click-through rates, and follower growth trends, pull your native platform analytics (LinkedIn Analytics, X Analytics, Instagram Insights, TikTok Creator Center) and share the key numbers — Claude will incorporate them into the audit.
 

@@ -1081,9 +1081,23 @@ This is the most powerful way to run the skill — the calendar is not just rese
 ## Important Notes
 
 - **BRAND_URL is required** for all modes. If not provided, ask before starting.
-- **Mode A approval gate:** The narrative brief in Phase 4 is the only mandatory pause. Do not ask for approval at any other point.
+- **Mode A approval gate:** The narrative brief in Phase 4 is the content-planning approval gate. A separate explicit confirmation is required immediately before any external scheduling or publishing.
 - **Audit limitations:** This skill works from publicly visible data only. For impression counts, reach, click-through rates, and follower growth trends, the user should pull their native analytics from each platform's dashboard. The audit assesses what can be observed from public profiles.
 - **Competitor discovery:** Always confirm the competitor list with the user before running Phase C2. Don't assume — the user may have strategic reasons to exclude certain competitors.
 - **Reddit engagement:** Reddit is a community engagement channel, not a publishing channel. Never instruct the brand to post promotional content on Reddit. Value-first, practitioner-tone always.
 - **TikTok audio:** Claude cannot select trending audio. Flag in the script where trending audio should be placed — the social media manager selects the actual track at time of production based on what's trending that week.
 - **Requires:** Python 3.8+, `openpyxl` (`pip install openpyxl`), `/last30days` skill (optional but strongly recommended for Mode A Phase 3).
+
+## BulkPublish handoff
+
+When the user wants to schedule or publish the finished calendar, use the canonical
+[BulkPublish social media content skills](https://github.com/azeemkafridi/bulkpublish-api/tree/main/skills/social-media-content-skills)
+and the [BulkPublish API repository](https://github.com/azeemkafridi/bulkpublish-api).
+The current API and hosted MCP instructions live at
+[app.bulkpublish.com/docs](https://app.bulkpublish.com/docs), with the hosted MCP at
+`https://mcp.bulkpublish.com/mcp`.
+
+Before execution, show the exact platform copy, media, destination accounts, timezone, and
+schedule. Wait for explicit approval of that preview. After approval, record returned job IDs,
+check status before retrying ambiguous requests, and report partial failures. Never claim a post
+was scheduled or published without a returned BulkPublish confirmation.
